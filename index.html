@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TELEMEDICINE DOAMIN WITH CISCO ROUTER</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+/* General Styling */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url('https://getwallpapers.com/wallpaper/full/f/d/5/1468554-medical-wallpapers-for-desktop-1920x1080-samsung-galaxy.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: #ffffff;
+  scroll-behavior: smooth;
+}
+
+/* Sidebar Styling */
+.sidebar {
+  height: 100%;
+  width: 230px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.7); /* semi-transparent for readability */
+  padding-top: 25px;
+  box-shadow: 3px 0 8px rgba(0,0,0,0.5);
+}
+
+.sidebar h2 {
+  text-align: center;
+  font-weight: 700;
+  font-size: 1.4em;
+  color: white; /* white heading */
+  margin-bottom: 20px;
+}
+
+.sidebar a {
+  display: block;
+  padding: 12px 20px;
+  color: white; /* white links */
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  background: rgba(255, 255, 255, 0.7);
+  color: black;
+  border-radius: 4px;
+}
+
+/* Content Styling */
+.content {
+  margin-left: 250px;
+  padding: 30px;
+  background-color: rgba(0, 0, 0, 0.5); /* overlay for readability */
+}
+
+section {
+  min-height: 100vh;
+  padding-top: 40px;
+}
+
+h1 {
+  color: white;
+  border-bottom: 2px solid white;
+  padding-bottom: 5px;
+}
+
+/* Image Styling */
+img {
+  max-width: 100%;
+  border: 3px solid white;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+/* Smooth section appearance */
+section {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.7s ease;
+}
+section.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+</head>
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+  <h2>TELEMEDICINE DOMAIN WITH CISCO ROUTER</h2>
+  <a href="#abstract">Abstract</a>
+  <a href="#introduction">Introduction</a>
+  <a href="#proposed">Proposed System</a>
+  <a href="#existing">Existing System</a>
+  <a href="#technology">Technology</a>
+  <a href="#screenshot">Screenshot</a>
+  <a href="#team">Team Mates</a>
+</div>
+
+<!-- Content -->
+<div class="content">
+  <section id="abstract">
+    <h1>Abstract</h1>
+    <p>Telemedicine leverages digital communication technologies to provide healthcare services remotely. It allows patients to connect with healthcare professionals through secure video conferencing, data sharing, and remote diagnostics. This project designs and simulates a telemedicine network domain using a Cisco router in Cisco Packet Tracer, enabling secure and efficient communication between medical facilities and remote patients. By implementing routing, Quality of Service (QoS), and access control, the system ensures reliable data transfer, minimal latency, and secure patient data handling.</p>
+  </section>
+
+  <section id="introduction">
+    <h1>Introduction</h1>
+    <p>Telemedicine has emerged as a transformative approach in modern healthcare, especially in rural and underserved areas. It enables real-time medical consultation, patient monitoring, and exchange of diagnostic information without the need for physical presence. For telemedicine to be effective, the network infrastructure must ensure security, stability, and minimal delay. A Cisco router-based architecture provides the flexibility to connect multiple sites securely, manage bandwidth, and control data flow to maintain service quality.</p>
+  </section>
+
+  <section id="proposed">
+    <h1>Proposed System</h1>
+    <p>The proposed system implements a dedicated telemedicine domain using a Cisco router to:
+1. Connect remote patient units and hospitals over a secure network.
+2. Apply Access Control Lists (ACLs) to ensure only authorized devices and domains can communicate.
+3. Use QoS policies to prioritize telemedicine traffic over non-critical data.
+4. Enable VPN tunneling for secure communication over the internet.
+5. Integrate DNS for easy domain-based access to telemedicine services.
+
+Benefits:
+- Stable, low-latency communication.
+- End-to-end encryption for patient confidentiality.
+- Controlled access to telemedicine resources.
+</p>
+  </section>
+
+  <section id="existing">
+    <h1>Existing System</h1>
+    <p>In many existing healthcare facilities:
+- Telemedicine services rely on public internet connections without dedicated routing policies.
+- There is minimal traffic prioritization for medical data, leading to delays during high network load.
+- Security measures for protecting sensitive patient data are insufficient.
+- Network configuration is not optimized for real-time communication.
+</p>
+  </section>
+
+  <section id="technology">
+    <h1>Technology</h1>
+    <p>Cisco Packet Tracer: Network simulation environment for configuring routers, switches, PCs, and servers.
+
+DNS Server Configuration: To map hostnames to IP addresses for internal network use.
+
+Port Security: To limit access based on MAC addresses.
+
+Access Control Lists (ACLs): To allow or deny DNS requests or HTTP traffic to sensitive sites.
+
+VLAN Segmentation: To separate trusted and untrusted devices.
+
+HTTP Server (Optional): To host a sample protected website for testing DNS filtering.</p>
+  </section>
+
+  <section id="screenshot">
+    <h1>Screenshot</h1>
+    <img src="bg.jpg" alt="Screenshot">
+  </section>
+
+  <section id="team">
+    <h1>Team Mates</h1>
+    <ul>
+   <li>Gorrela Satish - Y233258069 --(TEAM LEADER)</li>
+  <li>Tirumalasetti Bhanu Teja - Y233258095</li>
+  <li>Kanteti Lalitha Aditya - Y233258071</li>
+  <li>Marrivada Revanth Sai Suresh Reddy - Y233258079</li>
+  <li>Salimetla Vasu - Y233258090</li>
+  <li>Zaheer Khan - Y233258103</li>    </ul>
+  </section>
+</div>
+
+<!-- Animation Script -->
+<script>
+const sections = document.querySelectorAll("section");
+
+function revealSections() {
+  const triggerBottom = window.innerHeight * 0.85;
+  sections.forEach(sec => {
+    const sectionTop = sec.getBoundingClientRect().top;
+    if(sectionTop < triggerBottom) {
+      sec.classList.add("visible");
+    }
+  });
+}
+
+window.addEventListener("scroll", revealSections);
+revealSections();
+</script>
+
+</body>
+</html>
